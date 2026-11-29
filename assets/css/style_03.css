@@ -8,3 +8,11 @@
 #videos .section-heading>div{min-width:0}#videos .pipeline-summary{font-size:clamp(10px,.92vw,13px);max-width:none;white-space:nowrap}@media(max-width:900px){#videos .pipeline-summary{font-size:12px;white-space:normal}}
 
 #phone-videos .video-stage video{object-fit:contain;max-height:75vh}
+
+/* Align the input-photo stack with the video image, excluding its controls. */
+@media(min-width:701px){
+  .input-panel{position:relative;min-height:0}
+  .input-panel h3{position:absolute;bottom:100%;left:0;margin:0 0 10px}
+  .input-views{height:var(--video-height,auto);grid-template-rows:repeat(var(--input-count,5),minmax(0,1fr))}
+  .input-views img{height:100%;min-height:0;aspect-ratio:auto;object-fit:contain}
+}
