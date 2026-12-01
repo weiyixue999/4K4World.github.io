@@ -16,3 +16,15 @@
   .input-views{height:var(--video-height,auto);grid-template-rows:repeat(var(--input-count,5),minmax(0,1fr))}
   .input-views img{height:100%;min-height:0;aspect-ratio:auto;object-fit:contain}
 }
+
+/* Native-pixel detail, sampled from the same video to keep playback synchronized. */
+.phone-detail-surface{position:relative;line-height:0;isolation:isolate}
+.phone-detail-surface video{cursor:crosshair}
+.phone-detail-box{position:absolute;border:2px solid #87e4c3;box-shadow:0 0 0 1px #10251e;pointer-events:none;box-sizing:border-box;z-index:1}
+.phone-detail-panel{position:absolute;top:14px;left:14px;padding:5px;background:#10201deF;border:1px solid #87e4c3;border-radius:5px;box-shadow:0 4px 18px #0004;pointer-events:none;z-index:2}
+.phone-detail-panel>div{color:#a2f1d4;font-size:11px;letter-spacing:.09em;font-weight:700;line-height:22px}
+.phone-detail-panel canvas{display:block;width:clamp(140px,25vw,320px);height:auto;aspect-ratio:3/2}
+.phone-detail-controls{display:flex;align-items:center;gap:8px;font-size:13px;margin:12px 0;color:#243e33}
+.phone-detail-controls input{accent-color:#287859}
+.phone-detail-controls span{margin-left:auto;color:#64746d;font-size:12px}
+@media(max-width:700px){.phone-detail-panel{top:8px;left:8px;padding:3px}.phone-detail-panel canvas{width:140px}.phone-detail-controls{flex-wrap:wrap}.phone-detail-controls span{margin-left:0}.phone-detail-panel>div{font-size:9px;line-height:18px}}
