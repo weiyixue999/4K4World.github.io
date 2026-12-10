@@ -1,5 +1,5 @@
-function initializeSceneGallery(prefix) {'use strict';
-const $=id=>document.getElementById(prefix + id),clips=JSON.parse($('video-data').textContent),player=$('spiralVideo'),select=$('videoScene'),gallery=$('videoGallery'),status=$('videoStatus');
+function initializeSceneGallery(prefix, sceneClips) {'use strict';
+const $=id=>document.getElementById(prefix + id),clips=sceneClips||JSON.parse($('video-data').textContent),player=$('spiralVideo'),select=$('videoScene'),gallery=$('videoGallery'),status=$('videoStatus');
 let current=0,loaded=false,near=Boolean(prefix),visible=false,userPaused=false;
 new ResizeObserver(()=>{$('inputViews').style.setProperty('--video-height',player.getBoundingClientRect().height+'px')}).observe(player);
 player.muted=true;player.defaultMuted=true;player.loop=true;player.autoplay=false;player.preload='none';player.playsInline=true;player.removeAttribute('autoplay');if (!prefix) window.__spiralClips=clips;
@@ -16,3 +16,4 @@ $('explorePlay').onclick=()=>{if(player.paused){userPaused=false;load();visible=
 }
 initializeSceneGallery('');
 initializeSceneGallery('phone-');
+initializeSceneGallery('hitchcock-', HITCHCOCK_CLIPS);

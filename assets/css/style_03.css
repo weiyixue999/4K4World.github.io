@@ -7,7 +7,7 @@
 
 #videos .section-heading>div{min-width:0}#videos .pipeline-summary{font-size:clamp(10px,.92vw,13px);max-width:none;white-space:nowrap}@media(max-width:900px){#videos .pipeline-summary{font-size:12px;white-space:normal}}
 
-#phone-videos .video-stage video{object-fit:contain;max-height:75vh}
+#phone-videos .video-stage video,#hitchcock-videos .video-stage video{object-fit:contain;max-height:75vh}
 
 /* Align the input-photo stack with the video image, excluding its controls. */
 @media(min-width:701px){
