@@ -102,7 +102,7 @@
     "trajectory": "Slit-Scan \u2192 Dolly Zoom"
   },
   {
-    "name": "Shopping Bag",
+    "name": "Night Garden",
     "scene": "examples__phone_captured_4",
     "width": 1920,
     "height": 1080,
@@ -153,7 +153,7 @@
     "trajectory": "Slit-Scan \u2192 Dolly Zoom"
   },
   {
-    "name": "Chess King",
+    "name": "Indoor Sign",
     "scene": "examples_others__22",
     "width": 1920,
     "height": 1080,
@@ -187,7 +187,7 @@
     "trajectory": "Slit-Scan \u2192 Dolly Zoom"
   },
   {
-    "name": "Phone Capture",
+    "name": "Christmas Display",
     "scene": "examples_others__11",
     "width": 1920,
     "height": 1080,
@@ -204,7 +204,7 @@
     "trajectory": "Slit-Scan \u2192 Dolly Zoom"
   },
   {
-    "name": "Night Garden",
+    "name": "Shopping Bag",
     "scene": "examples_others__1",
     "width": 1920,
     "height": 1080,
@@ -221,7 +221,7 @@
     "trajectory": "Slit-Scan \u2192 Dolly Zoom"
   },
   {
-    "name": "Christmas Decorations",
+    "name": "Indoor Portrait",
     "scene": "examples_others__phone_captured_test_10",
     "width": 1920,
     "height": 1080,
@@ -272,7 +272,7 @@
     "trajectory": "Slit-Scan \u2192 Dolly Zoom"
   },
   {
-    "name": "Metro Sign",
+    "name": "Night Trees",
     "scene": "examples_others__2",
     "width": 1920,
     "height": 1080,
@@ -289,7 +289,7 @@
     "trajectory": "Slit-Scan \u2192 Dolly Zoom"
   },
   {
-    "name": "Night Street",
+    "name": "Metro Sign",
     "scene": "examples_others__5",
     "width": 1920,
     "height": 1080,
